@@ -2,72 +2,26 @@
 
 # terminal-agentrouter
 
-Все команды и ссылки из видео про AgentRouter — бесплатный баланс $175 на Opus 5, GPT-5.6 Sol и другие модели.
+Все команды и ссылки из видео про AgentRouter — бесплатный баланс $200 на Opus 5, GPT-5.6 Sol и другие модели.
 
 ## Быстрый старт
 
-1. Регистрация: https://agentrouter.org/register?aff=iNtp ($175 вместо $125)
+1. Регистрация: https://agentrouter.org/register?aff=iNtp ($200 вместо $125)
 2. GitHub аккаунт старше года (если нет — https://dark.shopping/products/view/old-accounts-github-1-year-akkaunty-githubcom-otlega-ot-1-goda)
 3. Скачиваем OpenCode: https://opencode.ai/download
 4. Создаём API ключ в личном кабинете (API Token → Create → Unlimited quota)
-5. Запускаем ОДНУ команду (ниже) — подставляем свой ключ
-
-## macOS (Terminal)
-
-```bash
-mkdir -p ~/.config/opencode && cat > ~/.config/opencode/opencode.json << 'EOF'
-{
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "agentrouter": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "AgentRouter",
-      "options": {
-        "baseURL": "https://agentrouter.org/v1",
-        "apiKey": "ВСТАВЬ_СВОЙ_КЛЮЧ"
-      },
-      "models": {
-        "claude-opus-4-6": { "name": "Claude Opus 4.6" },
-        "gpt-5.6-sol": { "name": "GPT-5.6 SOL" },
-        "deepseek-v4-flash": { "name": "DeepSeek V4 Flash" }
-      }
-    }
-  }
-}
-EOF
-```
-
-## Windows (PowerShell)
-
-```powershell
-New-Item -ItemType Directory -Force -Path "$HOME\.config\opencode" | Out-Null
-@"
-{
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "agentrouter": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "AgentRouter",
-      "options": {
-        "baseURL": "https://agentrouter.org/v1",
-        "apiKey": "ВСТАВЬ_СВОЙ_КЛЮЧ"
-      },
-      "models": {
-        "claude-opus-4-6": { "name": "Claude Opus 4.6" },
-        "gpt-5.6-sol": { "name": "GPT-5.6 SOL" },
-        "deepseek-v4-flash": { "name": "DeepSeek V4 Flash" }
-      }
-    }
-  }
-}
-"@ | Set-Content -Path "$HOME\.config\opencode\opencode.json" -Encoding UTF8
-```
-
-После команды перезапусти OpenCode полностью — в выпадающем списке моделей появится раздел **AgentRouter**.
+5. Открываем OpenCode Desktop: Настройки → Провайдеры → Подключить пользовательский провайдер
+6. Заполняем поля:
+   - ID провайдера: `agentrouter`
+   - Отображаемое имя: `AgentRouter`
+   - Базовый URL: `https://agentrouter.org/v1`
+   - Ключ API: твой ключ
+   - Модели: `claude-opus-5` → `OPUS 5`, `gpt-5.6-sol` → `GPT 5.6 SOL`
+7. Отправляем и полностью перезапускаем OpenCode — модели появятся в списке выбора.
 
 ## Полезные ссылки
 
-- AgentRouter (реф, $175): https://agentrouter.org/register?aff=iNtp
+- AgentRouter (реф, $200): https://agentrouter.org/register?aff=iNtp
 - AgentRouter (обычная): https://agentrouter.org
 - GitHub аккаунты (1+ год): https://dark.shopping/products/view/old-accounts-github-1-year-akkaunty-githubcom-otlega-ot-1-goda
 - OpenCode Desktop: https://opencode.ai/download

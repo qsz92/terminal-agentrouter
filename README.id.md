@@ -2,72 +2,26 @@
 
 # terminal-agentrouter
 
-Semua perintah dan tautan dari video tentang AgentRouter — saldo gratis $175 untuk Opus 5, GPT-5.6 Sol, dan model lainnya.
+Semua perintah dan tautan dari video tentang AgentRouter — saldo gratis $200 untuk Opus 5, GPT-5.6 Sol, dan model lainnya.
 
 ## Mulai cepat
 
-1. Pendaftaran: https://agentrouter.org/register?aff=iNtp ($175 alih-alih $125)
+1. Pendaftaran: https://agentrouter.org/register?aff=iNtp ($200 alih-alih $125)
 2. Akun GitHub berusia lebih dari satu tahun (jika belum punya — https://dark.shopping/products/view/old-accounts-github-1-year-akkaunty-githubcom-otlega-ot-1-goda)
 3. Unduh OpenCode: https://opencode.ai/download
 4. Buat kunci API di dasbor (API Token → Create → Unlimited quota)
-5. Jalankan SATU perintah (di bawah) — masukkan kunci Anda sendiri
-
-## macOS (Terminal)
-
-```bash
-mkdir -p ~/.config/opencode && cat > ~/.config/opencode/opencode.json << 'EOF'
-{
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "agentrouter": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "AgentRouter",
-      "options": {
-        "baseURL": "https://agentrouter.org/v1",
-        "apiKey": "MASUKKAN_KUNCI_ANDA"
-      },
-      "models": {
-        "claude-opus-4-6": { "name": "Claude Opus 4.6" },
-        "gpt-5.6-sol": { "name": "GPT-5.6 SOL" },
-        "deepseek-v4-flash": { "name": "DeepSeek V4 Flash" }
-      }
-    }
-  }
-}
-EOF
-```
-
-## Windows (PowerShell)
-
-```powershell
-New-Item -ItemType Directory -Force -Path "$HOME\.config\opencode" | Out-Null
-@"
-{
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "agentrouter": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "AgentRouter",
-      "options": {
-        "baseURL": "https://agentrouter.org/v1",
-        "apiKey": "MASUKKAN_KUNCI_ANDA"
-      },
-      "models": {
-        "claude-opus-4-6": { "name": "Claude Opus 4.6" },
-        "gpt-5.6-sol": { "name": "GPT-5.6 SOL" },
-        "deepseek-v4-flash": { "name": "DeepSeek V4 Flash" }
-      }
-    }
-  }
-}
-"@ | Set-Content -Path "$HOME\.config\opencode\opencode.json" -Encoding UTF8
-```
-
-Setelah menjalankan perintah, mulai ulang OpenCode sepenuhnya — bagian **AgentRouter** akan muncul di daftar dropdown model.
+5. Buka OpenCode Desktop: Pengaturan → Providers → Hubungkan penyedia kustom
+6. Isi kolomnya:
+   - ID penyedia: `agentrouter`
+   - Nama tampilan: `AgentRouter`
+   - URL dasar: `https://agentrouter.org/v1`
+   - Kunci API: kunci Anda
+   - Model: `claude-opus-5` → `OPUS 5`, `gpt-5.6-sol` → `GPT 5.6 SOL`
+7. Kirim dan restart OpenCode sepenuhnya — model akan muncul di daftar pilihan.
 
 ## Tautan berguna
 
-- AgentRouter (ref, $175): https://agentrouter.org/register?aff=iNtp
+- AgentRouter (ref, $200): https://agentrouter.org/register?aff=iNtp
 - AgentRouter (biasa): https://agentrouter.org
 - Akun GitHub (1+ tahun): https://dark.shopping/products/view/old-accounts-github-1-year-akkaunty-githubcom-otlega-ot-1-goda
 - OpenCode Desktop: https://opencode.ai/download
